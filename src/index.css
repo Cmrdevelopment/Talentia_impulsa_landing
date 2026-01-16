@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Smooth scroll for anchor navigation */
+html { scroll-behavior: smooth; }
+
+/* Simple dotted background helper (used in Process + Contact) */
+.dot-grid {
+  background-image: radial-gradient(circle at 1px 1px, rgba(209, 213, 219, 0.9) 1px, transparent 0);
+  background-size: 40px 40px;
+}
